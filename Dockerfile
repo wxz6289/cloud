@@ -5,4 +5,4 @@ RUN corepack prepare pnpm@10.33.2 --activate
 COPY package*.json pnpm-lock.yaml ./
 RUN pnpm install --only=production
 COPY . ./
-CMD [ "node" "app.js" ]
+CMD [ "pnpm" "start" ]
